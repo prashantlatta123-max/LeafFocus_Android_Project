@@ -1,0 +1,2 @@
+-keep class com.sarotech.leaffocus.ai.NativeEdgeRefiner { *; }
+-keep class org.tensorflow.lite.** { *; }
