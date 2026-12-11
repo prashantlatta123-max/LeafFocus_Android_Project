@@ -77,6 +77,7 @@ dependencies {
     // Offline AI Inference (LiteRT / TensorFlow Lite + GPU/NNAPI)
     implementation("com.google.ai.edge.litert:litert:1.0.1")
     implementation("com.google.ai.edge.litert:litert-gpu:1.0.1")
+    implementation("com.google.ai.edge.litert:litert-gpu-api:1.0.1")
     implementation("com.google.ai.edge.litert:litert-support:1.0.1")
 
     // EXIF Metadata
