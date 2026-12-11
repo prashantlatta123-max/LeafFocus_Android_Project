@@ -75,6 +75,6 @@ Java_com_sarotech_leaffocus_ai_NativeEdgeRefiner_fuseDepthWithHairMatte(
 
     env->ReleaseFloatArrayElements(depthArray, depth, JNI_ABORT);
     env->ReleaseFloatArrayElements(hairAlphaArray, alpha, JNI_ABORT);
-    env->ReleaseFloatArrayElements(rgbPixels, pixels, JNI_ABORT);
+    env->ReleaseIntArrayElements(rgbPixels, pixels, JNI_ABORT);
     return out;
 }
