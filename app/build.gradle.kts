@@ -74,6 +74,9 @@ dependencies {
     implementation("androidx.compose.material3:material3")
     implementation("androidx.compose.material:material-icons-extended")
 
+    // 100% Offline Bundled Human & Hair Portrait Segmentation (ML Kit)
+    implementation("com.google.mlkit:segmentation-selfie:16.0.0-beta6")
+
     // Offline AI Inference (LiteRT / TensorFlow Lite + GPU/NNAPI)
     implementation("com.google.ai.edge.litert:litert:1.0.1")
     implementation("com.google.ai.edge.litert:litert-gpu:1.0.1")
