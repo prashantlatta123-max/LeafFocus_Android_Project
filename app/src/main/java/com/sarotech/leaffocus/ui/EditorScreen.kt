@@ -235,11 +235,7 @@ fun EditorScreen(viewModel: EditorViewModel) {
             title = { Text("Leaf Focus", color = NeonLeafGreen, fontWeight = FontWeight.Bold) },
             text = {
                 Text(
-                    "Offline DSLR Portrait & Optical Bokeh Editor
-
-Developer: Prashant Latta
-Studio: Saro Tech
-Version: 1.0.0",
+                    "Offline DSLR Portrait & Optical Bokeh Editor\n\nDeveloper: Prashant Latta\nStudio: Saro Tech\nVersion: 1.0.0",
                     color = Color.White
                 )
             },
